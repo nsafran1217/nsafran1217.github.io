@@ -20,6 +20,10 @@ case $parentdir in
         theme=$parentdir
         termtitle="winterm"
         ;;
+    altix)
+        theme="sgi"
+        termtitle="winterm"
+        ;;
     hp)
         theme=$parentdir
         termtitle="hpterm"
