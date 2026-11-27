@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>nsafran.com - Installing T2 Linux on SGI Altix, with GPU</title>
+<link rel="stylesheet" href="/css/main.css">
+<link rel="stylesheet" href="/css/altix.css">
+</head>
+<body><table class="main-body-table"><tbody><tr>
+<td class="navbar"><div class="navbar">
+<div class="window-title">Navigation</div>
+<div class="nav-top"> </div>
+<div class="nav-mid"><div class="cde-menu">
+        <ul class="cde-menu">
+            <li class="home-link">
+                <a href="/index.html">
+                    <img src="/img/icons/Fphome.l.gif" height="40" alt="Home" class="nav-icon" style="vertical-align: middle;"> Home
+                </a>
+            </li>
+            <li class="home-link" style="margin-top: 6px;">
+                <a href="/blog/index.html">
+                    <img src="/img/icons/Fppenpd.l.gif" height="40" alt="Blog" class="nav-icon" style="vertical-align: middle;"> Blog
+                </a>
+            </li>
+            <li class="home-link" style="margin-top: 6px;">
+                <a href="/software/index.html">
+                    <img src="/img/icons/Dtapps.m.gif" height="40" alt="Software" class="nav-icon" style="vertical-align: middle;"> Software
+                </a>
+            </li>
+            <li class="section-link"><a href="/blog/about.html">About me</a></li>
+
+
+            <li class="section-heading"><span><img src="/img/icons/Dtterm.m.gif" class="nav-icon" style="vertical-align: middle;"> Computers</span></li>
+
+            <li class="section-link"><a href="/computers/sgi/sgi.html">Silicon Graphics</a></li>
+
+            <li class="sgi-nested subsection-link"><a href="/computers/sgi/altix/index.html">Altix Knowledge Base</a></li>
+            <li class="sgi-nested subsection-link"><a href="/computers/sgi/altix350.html">Altix 350</a></li>
+            <li class="sgi-nested subsection-link"><a href="/computers/sgi/altix3700.html">Altix 3700</a></li>
+            <li class="sgi-nested subsection-link"><a href="/computers/sgi/indigo2.html">Indigo2</a></li>
+            <li class="sgi-nested subsection-link"><a href="/computers/sgi/indy.html">Indy</a></li>
+            <li class="sgi-nested subsection-link"><a href="/computers/sgi/octane.html">Octane</a></li>
+
+            <li class="section-link"><a href="/computers/sun/sun.html">Sun Microsystems</a></li>
+
+            <li class="sun-nested subsection-link"><a href="/computers/sun/ipx.html">SPARCstation IPX</a></li>
+            <li class="sun-nested subsection-link"><a href="/computers/sun/sparc5.html">SPARCstation 5</a></li>
+            <li class="sun-nested subsection-link"><a href="/computers/sun/ultra1.html">Ultra 1</a></li>
+            <li class="sun-nested subsection-link"><a href="/computers/sun/ultra10.html">Ultra 10</a></li>
+
+            <li class="section-link"><a href="/computers/hp/hp.html">HP</a></li>
+
+            <li class="hp-nested subsection-link"><a href="/computers/hp/715.html">715/100</a></li>
+            <li class="hp-nested subsection-link"><a href="/computers/hp/c8000.html">C8000</a></li>
+            <li class="hp-nested subsection-link"><a href="/computers/hp/rp3440.html">rp3440</a></li>
+            <li class="hp-nested subsection-link"><a href="/computers/hp/rx2660.html">rx2660</a></li>
+
+            <li class="section-link"><a href="/computers/dec/dec.html">Digital</a></li>
+
+            <li class="dec-nested subsection-link"><a href="/computers/dec/pdp1134.html">PDP 11/34a</a></li>
+            <li class="dec-nested subsection-link"><a href="/computers/dec/vax3100.html">VAXstation 3100</a></li>
+            <li class="dec-nested subsection-link"><a href="/computers/dec/alpha1000.html">Alphaserver 1000</a></li>
+            <li class="dec-nested subsection-link"><a href="/computers/dec/vt240.html">VT240</a></li>
+
+            <li class="section-link"><a href="/computers/ibm/ibm.html">IBM</a></li>
+
+            <li class="ibm-nested subsection-link"><a href="/computers/ibm/rs6000.html">RS/6000 Model 43p</a></li>
+            <li class="ibm-nested subsection-link"><a href="/computers/ibm/power740.html">Power 740</a></li>
+
+            <li class="section-link"><a href="/computers/next/next.html">NeXT</a></li>
+
+            <li class="section-heading"><span><img src="/img/icons/DtABbil.m.gif" class="nav-icon" style="vertical-align: middle;">Projects</span></li>
+
+            <li class="section-link"><a href="/projects/z80/z80.html">Z80 Computer</a></li>
+
+            <li class="section-link"><a href="/projects/nixie/nixie.html">Nixie Tubes/VFD</a></li>
+            
+            <li class="subsection-link"><a href="/projects/nixie/in12-clock.html">Nixie Tube Clock</a></li>
+            <li class="subsection-link"><a href="/projects/nixie/weather-clock.html">Nixie Weather Clock</a></li>
+            <li class="subsection-link"><a href="/projects/nixie/ins1-matrix.html">INS-1 Nixie Tube Matrix</a></li>
+            <li class="subsection-link"><a href="/projects/nixie/iv17-board.html">IV17 VFD Board</a></li>
+            <li class="subsection-link"><a href="/projects/nixie/soyuz.html">Soyuz 744H Clock</a></li>
+            
+        </ul>
+        </div></div>
+<div class="nav-bot"> </div>
+</div></td>
+<td class="main-body-td">
+<div class="main-body-container">
+<div class="window-title">Terminal - Installing T2 Linux on SGI Altix, with GPU</div>
+<table class="win-row" cellspacing="0" cellpadding="0" border="0" width="100%"><tr>
+<td class="win-tl"> </td>
+<td class="win-t"> </td>
+<td class="win-tr"> </td>
+</tr></table>
+<table class="win-row" cellspacing="0" cellpadding="0" border="0" width="100%"><tr>
+<td class="win-l"> </td>
+<td class="win-body"><div class="main-body">
+<h1>Installing T2 Linux on SGI Altix, with GPU</h1>
+
+<p><em>Last Updated: 21-Nov-2026</em>
+<em>Categories: <a href="/blog/category/altix.html">Altix</a>, <a href="/blog/category/linux.html">Linux</a></em></p>
+
+<p>Below are instructions for installing T2 Linux on an SGI Altix. </p>
+
+<p><a href="https://files.nsafran.com/altix/t2/t2-ia64-desktop-r101611-sn2-20261126.iso"><strong>Download Link</strong></a></p>
+
+<h3>Booting the Installer</h3>
+
+<p>Boot the DVD as you would any other disk on an Altix. If your DVD drive is marginal, I recommend writing 
+the ISO to a hard drive with <code>dd</code>. <br>
+At the EFI menu, select "Boot option Maintenance menu" -&gt; "Boot From a file" -&gt; Whatever boot device you have. <br>
+If its the IDE DVD drive, it will say "Ata(Primary, Master)/CD" or something similar. 
+Then select "Treat like Removable Media Boot"</p>
+
+<p>I prefer to complete the installation via the L1 console, so I recommend editing the 
+Linux command line at the GRUB boot menu and adding: <code>console=ttySG0</code>  </p>
+
+<p><img src="/img/altix/grub-console.png" class="fullwidth"></p>
+
+<p>GRUB should load and boot T2 Live.</p>
+
+<p>The boot will take a while... Be patient.  It will likely get stuck at some points when starting services. <br>
+It will hang on <code>ldconfig.service/start</code> for a few minutes. <br>
+Don't panic if you see a stack trace or two. <br>
+If you get a kernel panic, reboot and try again. It appears unstable, but that might be my flaky DVD drive.</p>
+
+<p>If you have a Prism or an Altix with a PCI-E graphics card, you should end up at the KDE desktop.</p>
+
+<p>If after booting you don't have a GUI, you will need to reboot and add the following option to the kernel command line in GRUB: 
+<code>console=ttySG0</code></p>
+
+<h3>Installation</h3>
+
+<p><strong>If GUI</strong>: Open the T2 installer on the desktop. The password is <code>password</code>. <br>
+<strong>If L1 console</strong>: login with username=<code>root</code>, password=<code>password</code> <br>
+Run <code>stone install</code> to start the T2 installer.</p>
+
+<p><strong>In stone:</strong>  </p>
+
+<ul>
+<li>Select <code>Edit partition table of</code> whatever disk you want  </li>
+<li>Select <code>Classic Partitions</code>
+</li>
+<li>Erasing all data  </li>
+<li>Choose how big to make <code>/</code>. The rest will be swap. <br>
+I use ext4 for my root filesystem, but XFS may be a good choice for compatibility with SLES.</li>
+</ul>
+
+<p>After this, you should see the partitions are mounted. Double check that both <code>/</code> and <code>/boot/efi</code> are mounted. <br>
+If they aren't mounted, you need to get them mounted. The partitions should be mounted at <code>/mnt</code> for <code>/</code> and <code>/mnt/boot/efi</code> for <code>/boot/efi</code>.
+If it won't partition the disk, try to write a new GPT label to it with <code>fdisk</code> and reboot and try again.</p>
+
+<p>Picture of mounted partitions on /dev/sdb, my target disk for installation:
+<img src="/img/altix/mounted-disks.png" class="fullwidth"></p>
+
+<ul>
+<li>Arrow down below the disks to <code>9 Install the system</code> and select it</li>
+<li>Arrow down to <code>5 Start Package Manager</code> and  select it</li>
+</ul>
+
+<p>This will install all the packages. It will take a while, especially from a DVD <br>
+It needs to copy ~11 GB. My DVD gets 2-3 MB/s, so it takes about an hour</p>
+
+<hr>
+
+<ul>
+<li>Press continue to make the fstab</li>
+<li>Create a user and password</li>
+<li>Select your timezone</li>
+<li>Select a locale (C or English)</li>
+<li>Yes configure grub</li>
+<li>Continue</li>
+<li>select Continue</li>
+<li>select Create a ssh host keypair</li>
+<li>select Continue</li>
+<li>select Quit </li>
+<li>Reboot the system.  </li>
+</ul>
+
+<p>If you ever want the setup menu again, just run <code>stone</code></p>
+
+<h3>Using T2</h3>
+
+<ul>
+<li>Run <code>t2 up</code>  </li>
+<li>Now you can install applications with <code>t2 inst</code>.</li>
+</ul>
+
+<p>for example:</p>
+
+<pre><code>t2 inst btop
+t2 inst fastfetch
+</code></pre>
+
+<p>Package list is here: <a href="https://t2linux.com/packages/">https://t2linux.com/packages/</a></p>
+
+<ul>
+<li><p>Enable SSH: <code>systemctl enable --now sshd</code></p></li>
+<li><p>Disable GUI on bootup: 
+I usually like to manually start a GUI. Add this to your Linux command line in GRUB <br>
+(edit <code>/boot/grub/grub.cfg</code>) <br>
+<code>systemd.unit=multi-user.target</code></p></li>
+</ul>
+
+</div></td>
+<td class="win-r"> </td>
+</tr></table>
+<table class="win-row" cellspacing="0" cellpadding="0" border="0" width="100%"><tr>
+<td class="win-bl"> </td>
+<td class="win-b"> </td>
+<td class="win-br"> </td>
+</tr></table>
+</div>
+<div class="main-body-container">
+<div class="window-title">Terminal - GPU Setup</div>
+<table class="win-row" cellspacing="0" cellpadding="0" border="0" width="100%"><tr>
+<td class="win-tl"> </td>
+<td class="win-t"> </td>
+<td class="win-tr"> </td>
+</tr></table>
+<table class="win-row" cellspacing="0" cellpadding="0" border="0" width="100%"><tr>
+<td class="win-l"> </td>
+<td class="win-body"><div class="main-body">
+<h2>GPU Setup</h2>
+
+<p>See <a href="/blog/009-sn2-gpu.html">this post</a> for tested GPUs and PCI-e bridges.</p>
+
+<p>The GPU <strong>MUST</strong> be installed in the top PCI slot. There must not be any card installed in the slot directly below it. 
+(Meaning it must be the only card on the PCI bus. There are 2 PCI Busses on an altix 350 PCI riser.)</p>
+
+<ul>
+<li>run <code>stone</code>
+</li>
+<li>select x11 config.  </li>
+<li>select Run XcfgT2 (the T2 LiveCD auto configuration)</li>
+</ul>
+
+<p><em>For me it selected the wrong driver, and I had to manually change it.</em> <br>
+Edit <code>/etc/X11/xorg.conf</code> and confirm the correct driver, either <code>radeon</code> or <code>amdgpu</code>, is listed in <code>Section "Device"</code></p>
+
+<p>And launch X: <code>startx</code></p>
+
+<p>This will load TWM. Confirm that you have 3D acceleration: <br>
+<code>glxinfo | grep render</code></p>
+
+<p>You should see <code>Direct rendering: Yes</code> and your GPU driver as the renderer.</p>
+
+<pre><code>startx /usr/bin/startplasma-x11
+</code></pre>
+
+</div></td>
+<td class="win-r"> </td>
+</tr></table>
+<table class="win-row" cellspacing="0" cellpadding="0" border="0" width="100%"><tr>
+<td class="win-bl"> </td>
+<td class="win-b"> </td>
+<td class="win-br"> </td>
+</tr></table>
+</div>
+<div class="main-body-container">
+<div class="window-title">Terminal - Known Issues</div>
+<table class="win-row" cellspacing="0" cellpadding="0" border="0" width="100%"><tr>
+<td class="win-tl"> </td>
+<td class="win-t"> </td>
+<td class="win-tr"> </td>
+</tr></table>
+<table class="win-row" cellspacing="0" cellpadding="0" border="0" width="100%"><tr>
+<td class="win-l"> </td>
+<td class="win-body"><div class="main-body">
+<h2>Known Issues</h2>
+
+<p>The GPU driver sometimes crashes or locks up under very heavy load. <br>
+If you continue to have issues with this, add the following command to your kernel in GRUB: <br>
+<code>sn2_gpu_no_prefetch</code> <br>
+This will cause a 15-20% decrease in graphics performance, but should resolve the GPU lockup issues. <br>
+<a href="https://github.com/nsafran1217/sn2-kernel-tools/blob/main/docs/sn2-gpu-pic-prefetch-hang.md">More info about the prefetch issue</a></p>
+</div></td>
+<td class="win-r"> </td>
+</tr></table>
+<table class="win-row" cellspacing="0" cellpadding="0" border="0" width="100%"><tr>
+<td class="win-bl"> </td>
+<td class="win-b"> </td>
+<td class="win-br"> </td>
+</tr></table>
+</div>
+</td>
+<td class="td-spacer"></td>
+</tr></tbody></table></body>
+</html>

@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<title>nsafran.com - SGI Altix Knowledge Base</title>
+<title>nsafran.com - SGI Altix Documentation Repository</title>
 <link rel="stylesheet" href="/css/main.css">
-<link rel="stylesheet" href="/css/sgi-back.css">
+<link rel="stylesheet" href="/css/altix.css">
 </head>
 <body><table class="main-body-table"><tbody><tr>
 <td class="navbar"><div class="navbar">
@@ -34,6 +34,7 @@
 
             <li class="section-link"><a href="/computers/sgi/sgi.html">Silicon Graphics</a></li>
 
+            <li class="sgi-nested subsection-link"><a href="/computers/sgi/altix/index.html">Altix Knowledge Base</a></li>
             <li class="sgi-nested subsection-link"><a href="/computers/sgi/altix350.html">Altix 350</a></li>
             <li class="sgi-nested subsection-link"><a href="/computers/sgi/altix3700.html">Altix 3700</a></li>
             <li class="sgi-nested subsection-link"><a href="/computers/sgi/indigo2.html">Indigo2</a></li>
@@ -85,7 +86,7 @@
 <div class="nav-bot"> </div>
 </div></td>
 <td class="main-body-td"><div class="main-body-container">
-<div class="window-title">winterm - SGI Altix Knowledge Base</div>
+<div class="window-title">Terminal - SGI Altix Documentation Repository</div>
 <table class="win-row" cellspacing="0" cellpadding="0" border="0" width="100%"><tr>
 <td class="win-tl"> </td>
 <td class="win-t"> </td>
@@ -94,24 +95,163 @@
 <table class="win-row" cellspacing="0" cellpadding="0" border="0" width="100%"><tr>
 <td class="win-l"> </td>
 <td class="win-body"><div class="main-body">
-<h1>SGI Altix Knowledge Base</h1>
+<h1>SGI Altix Documentation Repository</h1>
 
-<p><em>Last Updated: 17-May-2026</em></p>
+<p><em>Last Updated: 20-Nov-2026</em></p>
 
-<h3>Modern Linux</h3>
+<p>This is a collection of documents relating to Altix machines.
+If I have several revisions of the same manual, all of them are listed with the newest being first. Older revisions sometimes cover hardware or details that were dropped later.</p>
 
-<p>Considerations for modern kernel:
-Make sure all SN2 drivers are built into the kernel. Currently they do not work correctly when loaded as modules</p>
+<p>All files are hosted at <a href="https://files.nsafran.com/altix/docs/">files.nsafran.com/altix/docs</a>.</p>
 
-<h3>Change Rack and Slot ID</h3>
+<h3>Hardware User's Guides</h3>
 
-<pre><code>brick slot &lt;#&gt;
-brick rack &lt;#&gt;
-</code></pre>
+<table>
+<tr>
+<th>Document</th>
+<th>Part Number</th>
+<th>Year</th>
+<th>Pages</th>
+</tr>
+<tr>
+<td><a href="https://files.nsafran.com/altix/docs/007-4579-001.pdf">SGI Altix 3000 User's Guide</a></td>
+<td>007-4579-001</td>
+<td>2003</td>
+<td>260</td>
+</tr>
+<tr>
+<td><a href="https://files.nsafran.com/altix/docs/007-4377-002.pdf">SGI Altix 3700 Bx2 User's Guide</a></td>
+<td>007-4377-002</td>
+<td>2004</td>
+<td>214</td>
+</tr>
+<tr>
+<td><a href="https://files.nsafran.com/altix/docs/007-4377-001.pdf">SGI Altix 3700 Bx2 User's Guide</a></td>
+<td>007-4377-001</td>
+<td>2004</td>
+<td>204</td>
+</tr>
+<tr>
+<td><a href="https://files.nsafran.com/altix/docs/007-4417-002.pdf">SGI Altix 350 Quick Start Guide</a></td>
+<td>007-4417-002</td>
+<td>2004</td>
+<td>22</td>
+</tr>
+<tr>
+<td><a href="https://files.nsafran.com/altix/docs/007-4417-001.pdf">SGI Altix 350 Quick Start Guide</a></td>
+<td>007-4417-001</td>
+<td>2004</td>
+<td>22</td>
+</tr>
+</table>
 
-<h3>NL4R ethernet use</h3>
+<h3>Bricks and Options</h3>
 
-<h3>QuickTransit setup</h3>
+<table>
+<tr>
+<th>Document</th>
+<th>Part Number</th>
+<th>Year</th>
+<th>Pages</th>
+</tr>
+<tr>
+<td>
+<a href="https://files.nsafran.com/altix/docs/007-4604-001.pdf">IX-brick Addendum</a> - PCI/PCI-X card and SCSI disk installation in the IX-brick</td>
+<td>007-4604-001</td>
+<td>2003</td>
+<td>34</td>
+</tr>
+<tr>
+<td>
+<a href="https://files.nsafran.com/altix/docs/007-4374-001.pdf">SGI IO10 PCI Option for Altix 350</a> - Base IO card (SATA, serial) used in the Altix 350</td>
+<td>007-4374-001</td>
+<td>2004</td>
+<td>4</td>
+</tr>
+</table>
+
+<h3>System Controller (L1/L2)</h3>
+
+<table>
+<tr>
+<th>Document</th>
+<th>Part Number</th>
+<th>Year</th>
+<th>Pages</th>
+</tr>
+<tr>
+<td><a href="https://files.nsafran.com/altix/docs/007-3938-006-L1-L2-software-manual.pdf">SGI L1 and L2 Controller Software User's Guide</a></td>
+<td>007-3938-006</td>
+<td>2006</td>
+<td>164</td>
+</tr>
+</table>
+
+<p>See also my page on the <a href="/computers/sgi/altix/l2.html">L2 controller software/replacement</a>.</p>
+
+<h3>Software and Development</h3>
+
+<table>
+<tr>
+<th>Document</th>
+<th>Part Number</th>
+<th>Year</th>
+<th>Pages</th>
+</tr>
+<tr>
+<td><a href="https://files.nsafran.com/altix/docs/007-4520-007.pdf">Linux Device Driver Programmer's Guide - Porting to SGI Altix Systems</a></td>
+<td>007-4520-007</td>
+<td>2008</td>
+<td>131</td>
+</tr>
+<tr>
+<td><a href="https://files.nsafran.com/altix/docs/007-4520-006.pdf">Linux Device Driver Programmer's Guide - Porting to SGI Altix Systems</a></td>
+<td>007-4520-006</td>
+<td>2005</td>
+<td>131</td>
+</tr>
+<tr>
+<td><a href="https://files.nsafran.com/altix/docs/007-4520-003.pdf">Linux Device Driver Programmer's Guide - Porting to SGI Altix 3000 Systems</a></td>
+<td>007-4520-003</td>
+<td>2003</td>
+<td>121</td>
+</tr>
+<tr>
+<td><a href="https://files.nsafran.com/altix/docs/007-4520-001.pdf">Linux Device Driver Programmer's Guide - Porting to SGI Altix 3000 Systems</a></td>
+<td>007-4520-001</td>
+<td>2003</td>
+<td>109</td>
+</tr>
+<tr>
+<td>
+<a href="https://files.nsafran.com/altix/docs/AAPPL-1.0-L2.4-S-SD-Wsgi-altix-tutorial.pdf">SGI Altix Applications Development and Optimization</a> - SGI training course material</td>
+<td>AAPPL-1.0-L2.4-S-SD-W</td>
+<td>2003</td>
+<td>482</td>
+</tr>
+</table>
+
+<h3>Articles</h3>
+
+<table>
+<tr>
+<th>Document</th>
+<th>Source</th>
+<th>Date</th>
+<th>Pages</th>
+</tr>
+<tr>
+<td>
+<a href="https://files.nsafran.com/altix/docs/utimes_1161.pdf">A 'Super Day' for Science at Duquesne</a> - The dedication of Duquesne University's Altix 3700 and Altix 350, the systems I now own. See my <a href="/computers/sgi/altix350.html">Altix 350</a> page.</td>
+<td>The Duquesne University Times</td>
+<td>3-Aug-2004</td>
+<td>1</td>
+</tr>
+</table>
+
+<p><a href="/computers/sgi/altix/index.html">Back to the Altix Knowledge Base</a></p>
+
+<p><em>Categories: <a href="/blog/category/sgi.html">SGI</a>, <a href="/blog/category/altix.html">Altix</a></em></p>
 </div></td>
 <td class="win-r"> </td>
 </tr></table>

@@ -2,6 +2,9 @@
 *Published: 10-Jun-2025 - Last Updated: 3-Jun-2026*
 Categories: Altix, Linux
 
+# THESE INSTRUCTIONS ARE OUTDATED
+[*** See new instructions here ***](/computers/sgi/altix/t2-install.html)
+
 T2 SDE is a source based linux distribution and package manager that runs on many different architectures. It is one of the last Linux distros that support IA64, and has been ported to some MIPS SGI machines as well.
 
 In my opinion, T2 is the best option in 2025 for a modern Linux on SGI Altix. 
