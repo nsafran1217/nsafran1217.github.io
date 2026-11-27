@@ -6,9 +6,9 @@ src_xml = $(shell find . -name '*.xml' -not -path './src/*' -not -path './img/*'
 
 posts   = index.html blog/index.html $(src_md:.md=.html) $(src_xml:.xml=.html)
 
-all: strip-metadata $(posts) sitemap.xml
+all: strip-metadata $(posts) sitemap.xml sync-mirror
 
-.PHONY: all strip-metadata sync-mirror
+.PHONY: all strip-metadata sync-mirror mirror-index
 
 
 # Generate all pages stored as .md
@@ -36,6 +36,13 @@ sitemap.xml: $(posts)
 strip-metadata:
 	./src/strip-metadata.sh
 
-# Sync file mirror
-sync-mirror:
-    rclone sync files.nsafran.com/ r2:ns-mirror --s3-no-check-bucket --size-only
+# Generate Apache-style directory listings for the file mirror
+mirror-index:
+	./src/gen-mirror-index.sh files.nsafran.com
+
+# Sync file mirror. Listings can change without changing size, so they are
+# re-copied by checksum after the size-only sync.
+sync-mirror: mirror-index
+	@echo "Syncing files.nsafran.com/ -> r2:ns-mirror"
+	rclone sync files.nsafran.com/ r2:ns-mirror --s3-no-check-bucket --s3-no-head --size-only -v --stats-one-line
+	rclone copy files.nsafran.com/ r2:ns-mirror --include "index.html" --s3-no-check-bucket --s3-no-head --checksum -v --stats-one-line

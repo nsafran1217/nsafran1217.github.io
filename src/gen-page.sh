@@ -21,8 +21,8 @@ case $parentdir in
         termtitle="winterm"
         ;;
     altix)
-        theme="sgi"
-        termtitle="winterm"
+        theme="altix"
+        termtitle="Terminal"
         ;;
     hp)
         theme=$parentdir

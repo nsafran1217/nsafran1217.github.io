@@ -3,6 +3,10 @@
 <img src="/img/icons/tM18j.gif" class="inline"></img>
 This website will serve as documentation for my computer and electronics projects.
 
+
+### [SGI Altix Knowledge Base](/computers/sgi/altix/index.html)
+
+
 <ul>
 <li>Various UNIX workstations and servers: 
     <ul>
