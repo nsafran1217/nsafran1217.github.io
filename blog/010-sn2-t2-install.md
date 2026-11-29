@@ -2,6 +2,7 @@
 *Published: 17-May-2026 - Last Updated: 21-Nov-2026*
 Categories: Altix, Linux
 
+[*** See new instructions here ***](/computers/sgi/altix/t2-install.html)
 # THESE INSTRUCTIONS ARE OUTDATED
 [*** See new instructions here ***](/computers/sgi/altix/t2-install.html)
 
