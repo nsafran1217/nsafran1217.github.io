@@ -24,7 +24,7 @@ exports a tarball you can copy to your HP-UX machine.
 
 <table>
 <tr><th>File</th><th>Size</th></tr>
-<tr><td><a href="https://files.nsafran.com/software/hpux/minecraft-1.11.2-hpux11.11-hppa-20261128.tar.gz">minecraft-1.11.2-hpux11.11-hppa-20261128.tar.gz</a></td><td>1.9 MB</td></tr>
+<tr><td><a href="https://files.nsafran.com/software/hpux/minecraft-1.11.2-hpux11.11-hppa-20261129.tar.gz">minecraft-1.11.2-hpux11.11-hppa-20261129.tar.gz</a></td><td>1.9 MB</td></tr>
 </table>
 
 
@@ -35,17 +35,17 @@ You also need HP's Java 6 for PA-RISC (product `Jdk60` or `Jre60`) installed in 
 
 On a Linux computer with internet access:
 
-    tar xzf minecraft-1.11.2-hpux11.11-hppa-20261128.tar.gz
-    cd minecraft-1.11.2-hpux11.11-hppa-20261128
+    tar xzf minecraft-1.11.2-hpux11.11-hppa-20261129.tar.gz
+    cd minecraft-1.11.2-hpux11.11-hppa-20261129
     ./get-minecraft.sh
 
 This downloads about 150 MB (1211 files) and writes
-`minecraft-1.11.2-hpux11.11-hppa-20261128-full.tar` next to the directory.
+`minecraft-1.11.2-hpux11.11-hppa-20261129-full.tar` next to the directory.
 
 Copy the `-full.tar` file to the HP-UX machine, then as root:
 
-    tar xf minecraft-1.11.2-hpux11.11-hppa-20261128-full.tar
-    cd minecraft-1.11.2-hpux11.11-hppa-20261128
+    tar xf minecraft-1.11.2-hpux11.11-hppa-20261129-full.tar
+    cd minecraft-1.11.2-hpux11.11-hppa-20261129
     ./install.sh                          # into /opt/minecraft (--prefix DIR)
     ./install.sh --link /usr/local/bin    # ...plus a "minecraft" command
 
